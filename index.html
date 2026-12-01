@@ -1,0 +1,2554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mistvale Tea Co. | Hill-grown tea, honestly made online</title>
+    <meta
+      name="description"
+      content="Discover thoughtful black, green and herbal teas from Mistvale Tea Co. Hill-grown tea, honestly made, with delivery across India."
+    />
+    <link rel="canonical" href="https://mistvale.example/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mistvale Tea Co." />
+    <meta
+      property="og:title"
+      content="Mistvale Tea Co. | Hill-grown tea, honestly made."
+    />
+    <meta
+      property="og:description"
+      content="Thoughtful teas for everyday rituals and meaningful gifts."
+    />
+    <meta property="og:url" content="https://mistvale.example/" />
+    <meta
+      property="og:image"
+      content="https://mistvale.example/images/hero-banner.webp"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Mistvale Tea Co. | Hill-grown tea, honestly made."
+    />
+    <meta
+      name="twitter:description"
+      content="Thoughtful teas for everyday rituals and meaningful gifts."
+    />
+    <meta name="theme-color" content="#1f3d2b" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --tea-green: #1f3d2b;
+        --leaf: #4f7942;
+        --cream: #f6f1e7;
+        --parchment: #ebe2cf;
+        --saffron: #d9962b;
+        --ink: #1b1b1b;
+        --error: #b3261e;
+        --white: #fffdf8;
+        --muted: #5c625a;
+        --line: #d8cfbc;
+        --radius: 10px;
+        --shadow: 0 12px 28px rgba(31, 61, 43, 0.09);
+        --content: 1200px;
+        --space-1: 8px;
+        --space-2: 16px;
+        --space-3: 24px;
+        --space-4: 32px;
+        --space-5: 48px;
+        --space-6: 64px;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 90px;
+      }
+      body {
+        margin: 0;
+        background: var(--cream);
+        color: var(--ink);
+        font-family: "DM Sans", sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+      }
+      button {
+        cursor: pointer;
+      }
+      a {
+        color: inherit;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      input:focus-visible,
+      select:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid var(--saffron);
+        outline-offset: 3px;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: "Fraunces", Georgia, serif;
+        font-weight: 600;
+        line-height: 1.12;
+        color: var(--tea-green);
+      }
+      h1 {
+        font-size: clamp(40px, 5.1vw, 64px);
+        margin-bottom: 16px;
+      }
+      h2 {
+        font-size: clamp(28px, 3vw, 40px);
+        margin-bottom: 16px;
+      }
+      h3 {
+        font-size: 22px;
+        margin-bottom: 8px;
+      }
+      .small {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .container {
+        width: min(var(--content), calc(100% - 32px));
+        margin-inline: auto;
+      }
+      .section {
+        padding: 64px 0;
+      }
+      .eyebrow {
+        font-size: 13px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        font-weight: 700;
+        color: var(--leaf);
+        margin-bottom: 12px;
+      }
+      .announcement {
+        background: var(--tea-green);
+        color: var(--cream);
+        text-align: center;
+        padding: 8px 16px;
+        font-size: 14px;
+      }
+      .announcement a {
+        text-underline-offset: 3px;
+      }
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(246, 241, 231, 0.97);
+        border-bottom: 1px solid var(--line);
+        backdrop-filter: blur(12px);
+      }
+      .header-inner {
+        min-height: 78px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .brand img {
+        width: 190px;
+        height: auto;
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+      .nav a {
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+        text-underline-offset: 7px;
+      }
+      .nav a:hover {
+        color: var(--leaf);
+        text-decoration: underline;
+      }
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .search-wrap {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 0 12px;
+        min-width: 210px;
+      }
+      .search-wrap input {
+        width: 100%;
+        min-width: 0;
+        border: 0;
+        background: transparent;
+        outline: none;
+        padding: 10px 0;
+      }
+      .icon-button {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        border: 1px solid transparent;
+        border-radius: var(--radius);
+        background: transparent;
+        color: var(--tea-green);
+        position: relative;
+      }
+      .icon-button:hover {
+        background: var(--parchment);
+      }
+
+      #wishlist-filter[aria-pressed="true"] {
+        color: var(--error);
+        }
+
+      .cart-count {
+        position: absolute;
+        right: 0;
+        top: 0;
+        min-width: 19px;
+        height: 19px;
+        border-radius: 50%;
+        background: var(--tea-green);
+        color: white;
+        font-size: 12px;
+        display: grid;
+        place-items: center;
+      }
+      .menu-toggle {
+        display: none;
+      }
+      .hero {
+        min-height: 390px;
+        display: flex;
+        align-items: center;
+        background:
+          linear-gradient(
+            90deg,
+            rgba(246, 241, 231, 0.94) 0%,
+            rgba(246, 241, 231, 0.83) 36%,
+            rgba(246, 241, 231, 0.04) 74%
+          ),
+          url("images/hero-banner.webp") center/cover no-repeat;
+      }
+      .hero-content {
+        max-width: 590px;
+        padding: 64px 0;
+      }
+      .hero p {
+        max-width: 480px;
+        color: #333b32;
+        font-size: 18px;
+        margin-bottom: 24px;
+      }
+      .button {
+        min-height: 46px;
+        padding: 11px 20px;
+        border: 1px solid var(--tea-green);
+        border-radius: var(--radius);
+        background: var(--tea-green);
+        color: #fffdf8;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        transition:
+          background-color 180ms ease,
+          border-color 180ms ease,
+          transform 180ms ease,
+          box-shadow 180ms ease;
+      }
+      .button:hover {
+        background: var(--leaf);
+        border-color: var(--leaf);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 14px rgba(31, 61, 43, 0.16);
+      }
+      .button:active {
+        transform: translateY(0);
+        box-shadow: none;
+      }
+      .button.secondary {
+        background: transparent;
+        color: var(--tea-green);
+      }
+      .button.secondary:hover {
+        background: var(--parchment);
+      }
+      .button.small-button {
+        min-height: 40px;
+        padding: 8px 12px;
+        font-size: 14px;
+      }
+      .trust-strip {
+        background: var(--parchment);
+        border-block: 1px solid var(--line);
+      }
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        padding: 20px 0;
+      }
+      .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 4px 16px;
+        border-right: 1px solid #cfc3ac;
+      }
+      .trust-item:last-child {
+        border-right: 0;
+      }
+      .trust-icon {
+        width: 42px;
+        height: 42px;
+        border: 1px solid var(--leaf);
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        color: var(--tea-green);
+        flex-shrink: 0;
+      }
+      .trust-item strong {
+        display: block;
+        font-size: 14px;
+      }
+      .trust-item span {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .shop-section {
+        padding-top: 56px;
+      }
+      .shop-heading {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 20px;
+        margin-bottom: 24px;
+      }
+      .shop-heading p {
+        margin-bottom: 0;
+        color: var(--muted);
+      }
+      .shop-controls {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .shop-controls .search-wrap {
+        min-width: 220px;
+      }
+      .select-control {
+        min-height: 44px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: var(--white);
+        padding: 8px 12px;
+        color: var(--ink);
+      }
+      .filter-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 24px;
+      }
+      .filter-chip {
+        min-height: 40px;
+        padding: 8px 16px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: transparent;
+        color: var(--tea-green);
+        font-size: 14px;
+      }
+      .filter-chip:hover {
+        background: var(--parchment);
+      }
+      .filter-chip[aria-pressed="true"] {
+        background: var(--tea-green);
+        color: white;
+        border-color: var(--tea-green);
+      }
+      .result-count {
+        margin-left: auto;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 20px;
+      }
+      .product-card {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        transition:
+          transform 200ms ease,
+          box-shadow 200ms ease,
+          border-color 200ms ease;
+      }
+      .product-card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow);
+        border-color: #c3b79f;
+      }
+      .product-image-wrap {
+        position: relative;
+        background: var(--parchment);
+        aspect-ratio: 1/1;
+        overflow: hidden;
+      }
+      .product-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .wish-button {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        background: rgba(255, 253, 248, 0.95);
+        border: 1px solid var(--line);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        color: var(--tea-green);
+      }
+      .wish-button[aria-pressed="true"] {
+        color: var(--error);
+      }
+      .product-info {
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .product-info h3 {
+        font-size: 20px;
+        margin-bottom: 8px;
+        color: var(--tea-green);
+      }
+      .product-desc {
+        font-size: 14px;
+        color: var(--muted);
+        margin-bottom: 12px;
+        flex: 1;
+      }
+      .price-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .price {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+      .rating {
+        font-size: 13px;
+        color: #81530b;
+        white-space: nowrap;
+      }
+      .stock {
+        font-size: 13px;
+        color: var(--leaf);
+        margin-bottom: 12px;
+      }
+      .stock.out {
+        color: var(--error);
+      }
+      .product-info .button {
+        width: 100%;
+        margin-top: auto;
+      }
+      .empty-state {
+        padding: 40px;
+        text-align: center;
+        background: var(--parchment);
+        border-radius: var(--radius);
+        grid-column: 1/-1;
+      }
+      .delivery-section {
+        padding-top: 8px;
+      }
+      .delivery-panel {
+        display: grid;
+        grid-template-columns: 1fr minmax(320px, 480px);
+        align-items: center;
+        gap: 24px;
+        background: var(--parchment);
+        padding: 28px;
+        border-radius: var(--radius);
+      }
+      .delivery-form {
+        display: flex;
+        gap: 8px;
+      }
+      .field {
+        width: 100%;
+        min-height: 46px;
+        border: 1px solid #938c7d;
+        border-radius: var(--radius);
+        background: var(--white);
+        padding: 10px 12px;
+        color: var(--ink);
+      }
+      .field-label {
+        display: block;
+        font-weight: 600;
+        font-size: 14px;
+        margin-bottom: 6px;
+      }
+      .form-message {
+        margin-top: 8px;
+        font-size: 14px;
+        min-height: 22px;
+      }
+      .form-message.error {
+        color: var(--error);
+      }
+      .form-message.success {
+        color: var(--tea-green);
+      }
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+      }
+      .review-card {
+        background: var(--parchment);
+        border-radius: var(--radius);
+        padding: 24px;
+      }
+      .quote-mark {
+        font-family: "Fraunces", serif;
+        color: var(--leaf);
+        font-size: 32px;
+        line-height: 1;
+      }
+      .review-card blockquote {
+        margin: 8px 0 16px;
+        font-size: 16px;
+      }
+      .review-card cite {
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 700;
+      }
+      .faq-section {
+        background: #f1eadb;
+      }
+      .faq-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 32px;
+      }
+      .faq-item {
+        border-bottom: 1px solid var(--line);
+        padding: 14px 0;
+      }
+      .faq-item summary {
+        cursor: pointer;
+        font-weight: 700;
+        color: var(--tea-green);
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      .faq-item summary::-webkit-details-marker {
+        display: none;
+      }
+      .faq-item summary::after {
+        content: "+";
+        font-size: 22px;
+        font-weight: 400;
+      }
+      .faq-item[open] summary::after {
+        content: "−";
+      }
+      .faq-item p {
+        margin: 12px 0 0;
+        color: #3d443d;
+      }
+      .newsletter {
+        padding: 40px 0;
+        background: var(--parchment);
+      }
+      .newsletter-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+      }
+      .newsletter-copy {
+        max-width: 430px;
+      }
+      .newsletter-copy h2 {
+        font-size: 30px;
+        margin-bottom: 8px;
+      }
+      .newsletter-form {
+        display: flex;
+        gap: 8px;
+        width: min(100%, 500px);
+      }
+      .footer {
+        background: var(--tea-green);
+        color: var(--cream);
+        padding: 48px 0 24px;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 1fr 1fr;
+        gap: 32px;
+      }
+      .footer h2,
+      .footer h3 {
+        color: var(--cream);
+      }
+      .footer h2 {
+        font-size: 28px;
+      }
+      .footer h3 {
+        font-size: 18px;
+      }
+      .footer p,
+      .footer a {
+        font-size: 14px;
+        color: #f1eadb;
+      }
+      .footer a:hover {
+        color: white;
+        text-decoration-thickness: 2px;
+      }
+      .footer-links {
+        display: grid;
+        gap: 8px;
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(246, 241, 231, 0.24);
+        margin-top: 32px;
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+      .legal {
+        font-size: 13px;
+        color: #e3dccd !important;
+        max-width: 850px;
+      }
+      .copyright {
+        font-size: 13px;
+        color: #e3dccd;
+      }
+      .overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 27, 19, 0.48);
+        z-index: 40;
+        opacity: 0;
+        visibility: hidden;
+        transition:
+          opacity 200ms ease,
+          visibility 200ms ease;
+      }
+      .overlay.open {
+        opacity: 1;
+        visibility: visible;
+      }
+      .drawer {
+        position: fixed;
+        z-index: 50;
+        right: 0;
+        top: 0;
+        height: 100dvh;
+        width: min(440px, 100%);
+        background: var(--cream);
+        box-shadow: -12px 0 32px rgba(0, 0, 0, 0.18);
+        padding: 24px;
+        overflow: auto;
+        transform: translateX(105%);
+        transition: transform 220ms ease;
+        display: flex;
+        flex-direction: column;
+      }
+      .drawer.open {
+        transform: translateX(0);
+      }
+      .drawer-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 16px;
+      }
+      .drawer-head h2 {
+        font-size: 28px;
+        margin: 0;
+      }
+      .cart-lines {
+        padding: 12px 0;
+        flex: 1;
+      }
+      .cart-line {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+        border-bottom: 1px solid var(--line);
+        padding: 16px 0;
+      }
+      .cart-line-name {
+        font-weight: 700;
+      }
+      .cart-line-sub {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .cart-line-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 8px;
+      }
+      .qty-button {
+        min-width: 36px;
+        min-height: 36px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: var(--white);
+        color: var(--tea-green);
+      }
+      .qty-number {
+        min-width: 20px;
+        text-align: center;
+      }
+      .remove-button {
+        border: 0;
+        background: transparent;
+        color: var(--error);
+        font-size: 14px;
+        text-decoration: underline;
+      }
+      .cart-pricing {
+        border-top: 1px solid var(--line);
+        padding-top: 16px;
+      }
+      .coupon-row {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      .coupon-row input {
+        min-width: 0;
+      }
+      .total-line {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 8px 0;
+      }
+      .total-line.grand {
+        font-size: 19px;
+        font-weight: 700;
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+        margin-top: 12px;
+      }
+      .shipping-note {
+        font-size: 14px;
+        color: var(--tea-green);
+        background: var(--parchment);
+        padding: 10px;
+        border-radius: 6px;
+        margin: 12px 0;
+      }
+      .shipping-bar {
+        height: 6px;
+        border-radius: 99px;
+        background: #d9d2c4;
+        overflow: hidden;
+        margin-top: 8px;
+      }
+      .shipping-bar span {
+        display: block;
+        height: 100%;
+        width: 0;
+        background: var(--leaf);
+        transition: width 180ms ease;
+      }
+      .cart-empty {
+        text-align: center;
+        padding: 40px 8px;
+        color: var(--muted);
+      }
+      .drawer-actions {
+        display: grid;
+        gap: 10px;
+        margin-top: 16px;
+      }
+      .quick-view {
+        position: fixed;
+        z-index: 60;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -46%);
+        width: min(720px, calc(100% - 32px));
+        max-height: 90dvh;
+        overflow: auto;
+        background: var(--cream);
+        border-radius: var(--radius);
+        padding: 24px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+        opacity: 0;
+        visibility: hidden;
+        transition:
+          opacity 180ms ease,
+          transform 180ms ease,
+          visibility 180ms ease;
+      }
+      .quick-view.open {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, -50%);
+      }
+      .quick-view-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+        align-items: center;
+      }
+      .quick-view-content img {
+        width: 100%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: var(--radius);
+      }
+      .quick-view-head {
+        display: flex;
+        justify-content: flex-end;
+      }
+      .toast {
+        position: fixed;
+        z-index: 80;
+        bottom: 24px;
+        left: 50%;
+        transform: translate(-50%, 20px);
+        background: var(--tea-green);
+        color: white;
+        padding: 12px 20px;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        opacity: 0;
+        visibility: hidden;
+        transition:
+          opacity 180ms ease,
+          transform 180ms ease;
+        max-width: calc(100% - 32px);
+      }
+      .toast.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, 0);
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      @media (max-width: 1000px) {
+        .nav {
+          gap: 14px;
+        }
+        .header-inner {
+          gap: 12px;
+        }
+        .brand img {
+          width: 160px;
+        }
+        .search-wrap {
+          min-width: 160px;
+        }
+        .product-grid {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+        .trust-item {
+          padding: 4px 8px;
+        }
+        .delivery-panel {
+          grid-template-columns: 1fr;
+        }
+        .shop-heading {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .shop-controls {
+          width: 100%;
+        }
+      }
+      @media (max-width: 720px) {
+        .section {
+          padding: 48px 0;
+        }
+        .header-inner {
+          min-height: 70px;
+          flex-wrap: wrap;
+          padding: 10px 0;
+        }
+        .brand img {
+          width: 150px;
+        }
+        .menu-toggle {
+          display: inline-flex;
+        }
+        .nav {
+          display: none;
+          order: 3;
+          width: 100%;
+          padding: 8px 0 4px;
+          flex-wrap: wrap;
+        }
+        .nav.open {
+          display: flex;
+        }
+        .header-actions {
+          margin-left: auto;
+        }
+        .header-actions .search-wrap {
+          display: none;
+        }
+        .hero {
+          min-height: 430px;
+          background-position: 58% center;
+          position: relative;
+        }
+        .hero::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background: linear-gradient(
+            90deg,
+            rgba(246, 241, 231, 0.94),
+            rgba(246, 241, 231, 0.76) 62%,
+            rgba(246, 241, 231, 0.15)
+          );
+        }
+        .hero-content {
+          position: relative;
+          padding: 56px 0;
+        }
+        .hero p {
+          font-size: 16px;
+          max-width: 340px;
+        }
+        .trust-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 12px;
+        }
+        .trust-item {
+          border-right: 0;
+          padding: 8px 0;
+        }
+        .trust-icon {
+          width: 36px;
+          height: 36px;
+        }
+        .shop-controls .search-wrap {
+          display: flex;
+          flex: 1;
+          min-width: 100%;
+        }
+        .shop-controls .select-control {
+          flex: 1;
+          min-width: 0;
+        }
+        .filter-row {
+          margin-bottom: 18px;
+        }
+        .product-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 12px;
+        }
+        .product-info {
+          padding: 12px;
+        }
+        .product-info h3 {
+          font-size: 18px;
+        }
+        .product-desc {
+          font-size: 14px;
+        }
+        .price-row {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 4px;
+        }
+        .reviews-grid {
+          grid-template-columns: 1fr;
+        }
+        .review-card {
+          padding: 20px;
+        }
+        .faq-grid {
+          grid-template-columns: 1fr;
+          gap: 0;
+        }
+        .newsletter-inner {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 16px;
+        }
+        .newsletter-form {
+          width: 100%;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 24px;
+        }
+        .footer-grid > div:first-child {
+          grid-column: 1/-1;
+        }
+        .delivery-panel {
+          padding: 20px;
+        }
+        .quick-view-content {
+          grid-template-columns: 1fr;
+        }
+        .quick-view-content img {
+          max-height: 260px;
+        }
+        .quick-view {
+          padding: 16px;
+        }
+        .footer-bottom {
+          flex-direction: column;
+        }
+      }
+      @media (max-width: 390px) {
+        .container {
+          width: calc(100% - 24px);
+        }
+        .announcement {
+          font-size: 12px;
+        }
+        .brand img {
+          width: 132px;
+        }
+        .header-actions {
+          gap: 2px;
+        }
+        .product-info h3 {
+          font-size: 17px;
+        }
+        .product-info {
+          padding: 10px;
+        }
+        .product-desc {
+          font-size: 13px;
+        }
+        .button {
+          padding: 10px 14px;
+        }
+        .trust-item {
+          gap: 8px;
+        }
+        .trust-item span {
+          font-size: 12px;
+        }
+        .delivery-form,
+        .newsletter-form {
+          flex-direction: column;
+        }
+        .delivery-form .button,
+        .newsletter-form .button {
+          width: 100%;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+        .footer-grid > div:first-child {
+          grid-column: auto;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="announcement">
+      Thoughtful tea, delivered across India.
+      <a href="#delivery">Check delivery times</a>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Mistvale Tea Co. home"
+          ><img src="images/logo.svg" alt="Mistvale Tea Co."
+        /></a>
+        <button
+          class="icon-button menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Open navigation"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </svg>
+        </button>
+        <nav class="nav" id="main-nav" aria-label="Main navigation">
+          <a href="#home">Home</a><a href="#shop">Shop teas</a
+          ><a href="#story">Our approach</a><a href="#faq">FAQs</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <label class="search-wrap" aria-label="Search teas"
+            ><svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              aria-hidden="true"
+            >
+              <circle cx="10.8" cy="10.8" r="6.8" />
+              <path d="m16 16 5 5" /></svg
+            ><input
+              id="header-search"
+              type="search"
+              placeholder="Search teas…"
+              autocomplete="off" /></label
+          >
+          <button
+            class="icon-button"
+            id="wishlist-filter"
+            aria-label="Show saved teas"
+            title="Show saved teas"
+          >
+            <svg
+              width="23"
+              height="23"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"
+              />
+            </svg></button
+          ><button
+            class="icon-button"
+            id="open-cart"
+            aria-label="Open shopping cart"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L22 8H6"
+              />
+              <circle cx="10" cy="21" r="1" />
+              <circle cx="18" cy="21" r="1" /></svg
+            ><span class="cart-count" id="cart-count" aria-live="polite"
+              >0</span
+            >
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="home">
+      <section class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <p class="eyebrow">From the misty hills of Darjeeling</p>
+            <h1>Hill-grown tea,<br />honestly made.</h1>
+            <p>
+              Thoughtfully chosen leaves for slow mornings, shared moments and
+              everyday rituals.
+            </p>
+            <a class="button" href="#shop"
+              >Shop the teas <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="trust-strip" id="story" aria-label="Why Mistvale">
+        <div class="container trust-grid">
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true"
+              ><svg
+                width="23"
+                height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              >
+                <path d="M20 4C10 4 5 8 5 15c0 3 2 5 5 5 7 0 10-7 10-16Z" />
+                <path d="M3 22 14 9" /></svg
+            ></span>
+            <div>
+              <strong>Thoughtfully made</strong
+              ><span>Tea for everyday rituals</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true"
+              ><svg
+                width="23"
+                height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              >
+                <path d="M3 7h11v11H3zM14 11h4l3 3v4h-7z" />
+                <circle cx="7" cy="19" r="2" />
+                <circle cx="18" cy="19" r="2" /></svg
+            ></span>
+            <div>
+              <strong>Delivery across India</strong
+              ><span>2–5 working days, by pincode</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true"
+              ><svg
+                width="23"
+                height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              >
+                <path d="M12 3 20 6v6c0 5-3.4 8-8 10-4.6-2-8-5-8-10V6z" />
+                <path d="m8 12 2.5 2.5L16 9" /></svg
+            ></span>
+            <div>
+              <strong>Easy returns</strong
+              ><span>Unopened packs within 7 days</span>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon" aria-hidden="true"
+              ><svg
+                width="23"
+                height="23"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+              >
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 10h18M7 15h4" /></svg
+            ></span>
+            <div>
+              <strong>Clear, honest details</strong
+              ><span>Prices include GST</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container shop-section" id="shop">
+        <div class="shop-heading">
+          <div>
+            <p class="eyebrow">Find your next favourite</p>
+            <h2>Our teas</h2>
+            <p>From bold, malty leaves to gentle herbal blends.</p>
+          </div>
+          <div class="shop-controls">
+            <label class="search-wrap"
+              ><svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <circle cx="10.8" cy="10.8" r="6.8" />
+                <path d="m16 16 5 5" /></svg
+              ><input
+                id="shop-search"
+                type="search"
+                placeholder="Search by tea or flavour…"
+                autocomplete="off"
+              /><span class="sr-only">Search products</span></label
+            ><label class="sr-only" for="sort">Sort products</label
+            ><select class="select-control" id="sort">
+              <option value="featured">Featured</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+        <div
+          class="filter-row"
+          role="group"
+          aria-label="Filter teas by category"
+        >
+          <button class="filter-chip" data-category="all" aria-pressed="true">
+            All teas</button
+          ><button
+            class="filter-chip"
+            data-category="Black"
+            aria-pressed="false"
+          >
+            Black tea</button
+          ><button
+            class="filter-chip"
+            data-category="Green"
+            aria-pressed="false"
+          >
+            Green tea</button
+          ><button
+            class="filter-chip"
+            data-category="Herbal"
+            aria-pressed="false"
+          >
+            Herbal</button
+          ><button
+            class="filter-chip"
+            data-category="Gifts"
+            aria-pressed="false"
+          >
+            Gifts</button
+          ><span class="result-count" id="result-count" aria-live="polite"
+            >8 teas</span
+          >
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </section>
+      <section class="container delivery-section section" id="delivery">
+        <div class="delivery-panel">
+          <div>
+            <p class="eyebrow">Plan your cup</p>
+            <h2>Check delivery to your pincode</h2>
+            <p class="small">
+              Enter your 6-digit Indian pincode to see the estimated delivery
+              time.
+            </p>
+          </div>
+          <form id="delivery-form" novalidate>
+            <label class="field-label" for="pincode">Delivery pincode</label>
+            <div class="delivery-form">
+              <input
+                class="field"
+                id="pincode"
+                name="pincode"
+                inputmode="numeric"
+                autocomplete="postal-code"
+                maxlength="6"
+                placeholder="e.g. 734001"
+                required
+              /><button class="button" type="submit" id="pin-submit">
+                Check delivery
+              </button>
+            </div>
+            <p class="form-message" id="pin-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+      <section class="container section" aria-labelledby="reviews-heading">
+        <p class="eyebrow">A note from our customers</p>
+        <h2 id="reviews-heading">What our customers say</h2>
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <blockquote>
+              Best masala chai I have ever had. Tastes like my nani's kitchen.
+            </blockquote>
+            <cite>— Ananya, Pune</cite>
+          </article>
+          <article class="review-card">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <blockquote>
+              The Darjeeling first flush is so fresh. Packaging was lovely too.
+            </blockquote>
+            <cite>— Rohit, Bengaluru</cite>
+          </article>
+          <article class="review-card">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <blockquote>
+              Bought the sampler as a gift and now my whole family is hooked.
+            </blockquote>
+            <cite>— Meera, Kochi</cite>
+          </article>
+        </div>
+      </section>
+      <section class="faq-section section" id="faq">
+        <div class="container">
+          <p class="eyebrow">Good to know</p>
+          <h2>Frequently asked questions</h2>
+          <div class="faq-grid" id="faq-list">
+            <details class="faq-item">
+              <summary>How long does delivery take?</summary>
+              <p>
+                2 to 5 working days depending on your pincode. Use the delivery
+                check to see yours.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I return tea?</summary>
+              <p>
+                Unopened packs can be returned within 7 days of delivery. Opened
+                tea cannot be returned for hygiene reasons.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>How should I store my tea?</summary>
+              <p>
+                In an airtight container, away from light, heat and strong
+                smells. It tastes best within 6 months of opening.
+              </p>
+            </details>
+            <details class="faq-item">
+              <summary>Is Chamomile &amp; Tulsi caffeine-free?</summary>
+              <p>Yes, it is a caffeine-free herbal blend.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do you ship outside India?</summary>
+              <p>Not yet. We currently deliver within India only.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I send tea as a gift?</summary>
+              <p>
+                Yes. The Tea Lover's Sampler comes in a wooden gift box with a
+                brewing guide.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="newsletter" id="newsletter">
+        <div class="container newsletter-inner">
+          <div class="newsletter-copy">
+            <p class="eyebrow">A little note from the hills</p>
+            <h2>Join our tea community</h2>
+            <p class="small">
+              Get thoughtful tea updates and new arrivals in your inbox.
+            </p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div style="flex: 1; min-width: 0">
+              <label class="sr-only" for="newsletter-email">Email address</label
+              ><input
+                class="field"
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Your email address"
+                autocomplete="email"
+                required
+              />
+              <p
+                class="form-message"
+                id="newsletter-message"
+                aria-live="polite"
+              ></p>
+            </div>
+            <button class="button" type="submit">Sign me up</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <img
+              src="images/logo.svg"
+              alt="Mistvale Tea Co."
+              width="180"
+              style="filter: brightness(0) invert(1); margin-bottom: 16px"
+            />
+            <p>Hill-grown tea, honestly made.</p>
+            <p>Founded in 2019</p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>14 Hill Cart Road, Siliguri,<br />West Bengal 734001, India</p>
+            <p>
+              <a href="tel:+919000012345">+91 90000 12345</a><br /><a
+                href="mailto:hello@mistvale.example"
+                >hello@mistvale.example</a
+              >
+            </p>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <div class="footer-links">
+              <a href="#shop">Shop all teas</a
+              ><a href="#delivery">Delivery check</a
+              ><a href="#faq">FAQs and returns</a
+              ><a
+                href="https://instagram.com/mistvale.example"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>
+            <p class="legal">
+              All prices are inclusive of GST. Returns are accepted within 7
+              days of delivery on unopened packs only; opened tea cannot be
+              returned for hygiene reasons. Tea colour and flavour may vary
+              slightly between harvests.
+            </p>
+            <p class="copyright">&copy; 2020 MistVale. All right reserved.</p>
+          </div>
+          <a href="https://mistvale.example">mistvale.example</a>
+        </div>
+      </div>
+    </footer>
+    <div class="overlay" id="overlay" tabindex="-1" aria-hidden="true"></div>
+    <aside
+      class="drawer"
+      id="cart-drawer"
+      aria-labelledby="cart-title"
+      aria-hidden="true"
+    >
+      <div class="drawer-head">
+        <h2 id="cart-title">Your cart</h2>
+        <button class="icon-button" id="close-cart" aria-label="Close cart">
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </div>
+      <div id="cart-items" class="cart-lines"></div>
+      <div class="cart-pricing">
+        <p class="shipping-note" id="shipping-note">
+          Add teas to your cart to see shipping.
+        </p>
+        <div class="shipping-bar" aria-hidden="true">
+          <span id="shipping-progress"></span>
+        </div>
+        <form class="coupon-row" id="coupon-form">
+          <label class="sr-only" for="coupon-code">Coupon code</label
+          ><input
+            class="field"
+            id="coupon-code"
+            placeholder="Coupon code"
+            autocomplete="off"
+          /><button class="button secondary small-button" type="submit">
+            Apply
+          </button>
+        </form>
+        <p class="form-message" id="coupon-message" aria-live="polite"></p>
+        <div id="cart-totals"></div>
+        <div class="drawer-actions">
+          <button class="button" id="checkout-button" type="button">
+            Continue to checkout</button
+          ><button
+            class="button secondary"
+            id="continue-shopping"
+            type="button"
+          >
+            Continue shopping
+          </button>
+        </div>
+      </div>
+    </aside>
+    <div
+      class="quick-view"
+      id="quick-view"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="quick-view-title"
+      aria-hidden="true"
+    >
+      <div class="quick-view-head">
+        <button
+          class="icon-button"
+          id="close-quick-view"
+          aria-label="Close product details"
+        >
+          ✕
+        </button>
+      </div>
+      <div class="quick-view-content" id="quick-view-content"></div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <!-- Checkout contract: keep this form's action, method, id, and field names unchanged. -->
+    <form
+      id="checkout-form"
+      action="https://mistvale.example/cart/checkout"
+      method="POST"
+      hidden
+    >
+      <input type="hidden" name="items" /><input type="hidden" name="coupon" />
+    </form>
+    <script>
+      const PRODUCTS = [
+        {
+          id: 101,
+          name: "Assam Breakfast Black Tea",
+          category: "Black",
+          price: 349,
+          stock: 40,
+          image: "images/tea-02.webp",
+          desc: "Strong, malty CTC tea from Upper Assam estates. Perfect with milk and a little sugar in the morning.",
+        },
+        {
+          id: 102,
+          name: "Darjeeling First Flush",
+          category: "Black",
+          price: 1299,
+          stock: 12,
+          image: "images/tea-01.webp",
+          desc: "Delicate, floral spring harvest leaves with a muscatel note. Best without milk.",
+          rating: 4.8,
+          reviews: 128,
+        },
+        {
+          id: 103,
+          name: "Kashmiri Kahwa",
+          category: "Green",
+          price: 549,
+          stock: 25,
+          image: "images/tea-05.webp",
+          desc: "Green tea with saffron, cardamom, cinnamon and almond flakes.",
+        },
+        {
+          id: 104,
+          name: "Masala Chai Blend",
+          category: "Black",
+          price: 399,
+          stock: 60,
+          image: "images/tea-06.webp",
+          desc: "Bold Assam leaves with ginger, cardamom, clove and black pepper. Our bestseller.",
+          rating: 4.7,
+          reviews: 342,
+        },
+        {
+          id: 105,
+          name: "Nilgiri Green Tea",
+          category: "Green",
+          price: 449,
+          stock: 30,
+          image: "images/tea-03.webp",
+          desc: "Smooth, grassy green tea from the Blue Mountains of the south.",
+        },
+        {
+          id: 106,
+          name: "Chamomile & Tulsi",
+          category: "Herbal",
+          price: 499,
+          stock: 18,
+          image: "images/tea-04.webp",
+          desc: "Caffeine-free calming blend of chamomile flowers and holy basil.",
+        },
+        {
+          id: 107,
+          name: "Hibiscus Rose Infusion",
+          category: "Herbal",
+          price: 599,
+          stock: 0,
+          image: "images/tea-07.webp",
+          desc: "Tangy hibiscus with rose petals. Lovely iced.",
+        },
+        {
+          id: 108,
+          name: "Tea Lover's Sampler Gift Box",
+          category: "Gifts",
+          price: 1899,
+          stock: 9,
+          image: "images/tea-08.webp",
+          desc: "Six of our favourite teas in a wooden gift box with a brewing guide.",
+        },
+      ];
+      // ---- API START: simulated store backend. DO NOT CHANGE this block. ----
+      const API = {
+        // Searches names and descriptions. Returns a Promise of matching product ids.
+        // Like a real server, response time varies with the query.
+        search: function (query) {
+          const q = String(query).trim().toLowerCase();
+          const delay = Math.max(120, 900 - q.length * 140);
+          return new Promise(function (resolve) {
+            setTimeout(function () {
+              resolve(
+                PRODUCTS.filter(function (p) {
+                  return (
+                    p.name.toLowerCase().includes(q) ||
+                    p.desc.toLowerCase().includes(q)
+                  );
+                }).map(function (p) {
+                  return p.id;
+                }),
+              );
+            }, delay);
+          });
+        },
+        // Delivery estimate for an Indian pincode. Resolves { serviceable, days }.
+        // Rejects with Error('INVALID_PINCODE') for anything that is not a valid 6-digit pincode.
+        checkPincode: function (pin) {
+          const zones = {
+            73: 2,
+            70: 3,
+            71: 3,
+            11: 4,
+            40: 4,
+            56: 5,
+            60: 5,
+            50: 5,
+          };
+          return new Promise(function (resolve, reject) {
+            setTimeout(
+              function () {
+                if (!/^[1-9][0-9]{5}$/.test(String(pin)))
+                  return reject(new Error("INVALID_PINCODE"));
+                const days = zones[String(pin).slice(0, 2)];
+                resolve(
+                  days
+                    ? { serviceable: true, days: days }
+                    : { serviceable: false },
+                );
+              },
+              400 + Math.random() * 600,
+            );
+          });
+        },
+      };
+      // ---- API END ----
+      const FREE_SHIPPING_THRESHOLD = 599; // Existing cart code uses ₹599; see NOTES.md for the conflicting announcement.
+      const MAX_PER_PRODUCT = 5;
+      const $ = (selector, root = document) => root.querySelector(selector);
+      const $$ = (selector, root = document) => [
+        ...root.querySelectorAll(selector),
+      ];
+      const formatINR = (value) =>
+        "₹" +
+        Number(value).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      const formatPrice = (value) =>
+        "₹" +
+        Number(value).toLocaleString("en-IN", { maximumFractionDigits: 2 });
+      let cart = readCart();
+      let discount = 0;
+      let appliedCoupon = "";
+      let activeCategory = "all";
+      let activeSort = "featured";
+      let searchText = "";
+      let savedWishes = readWishes();
+      let searchSequence = 0;
+      let toastTimer;
+      let lastFocusedElement = null;
+      function readCart() {
+        try {
+          const saved = JSON.parse(localStorage.getItem("mv_cart") || "[]");
+          if (!Array.isArray(saved)) return [];
+          return saved
+            .map((row) => {
+              const p = PRODUCTS.find((item) => item.id === Number(row.id));
+              if (!p) return null;
+              const qty = Math.max(
+                1,
+                Math.min(
+                  MAX_PER_PRODUCT,
+                  p.stock,
+                  Math.floor(Number(row.qty) || 1),
+                ),
+              );
+              return p.stock > 0 ? { id: p.id, qty } : null;
+            })
+            .filter(Boolean)
+            .filter(
+              (row, i, arr) => arr.findIndex((x) => x.id === row.id) === i,
+            );
+        } catch {
+          return [];
+        }
+      }
+      function readWishes() {
+        try {
+          const v = JSON.parse(localStorage.getItem("mv_wishlist") || "[]");
+          return Array.isArray(v)
+            ? v.map(Number).filter((id) => PRODUCTS.some((p) => p.id === id))
+            : [];
+        } catch {
+          return [];
+        }
+      }
+      function saveCart() {
+        try {
+          localStorage.setItem("mv_cart", JSON.stringify(cart));
+        } catch {
+          /* Storage can be unavailable in private browsing. */
+        }
+      }
+      function saveWishes() {
+        try {
+          localStorage.setItem("mv_wishlist", JSON.stringify(savedWishes));
+        } catch {
+          /* Wishlist remains usable for this session. */
+        } 
+      }
+      function getProduct(id) {
+        return PRODUCTS.find((p) => p.id === Number(id));
+      }
+      function subtotal() {
+        return cart.reduce((sum, line) => {
+          const p = getProduct(line.id);
+          return sum + (p ? p.price * line.qty : 0);
+        }, 0);
+      }
+      function eligibleSubtotal() {
+        return cart.reduce((sum, line) => {
+          const p = getProduct(line.id);
+          return sum + (p && p.category !== "Gifts" ? p.price * line.qty : 0);
+        }, 0);
+      }
+      function calculateDiscount() {
+        if (appliedCoupon !== "WELCOME10" || subtotal() < 399) return 0;
+        return Math.min(150, eligibleSubtotal() * 0.1);
+      }
+      function shippingCost() {
+        return subtotal() - discount >= FREE_SHIPPING_THRESHOLD ||
+          subtotal() === 0
+          ? 0
+          : 49;
+      }
+      function total() {
+        return Math.round(subtotal() - discount + shippingCost());
+      }
+      function updateCount() {
+        const count = cart.reduce((sum, line) => sum + line.qty, 0);
+        $("#cart-count").textContent = count;
+        $("#cart-count").setAttribute("aria-label", `${count} items in cart`);
+      }
+      function sortList(list) {
+        const copy = [...list];
+        copy.sort((a, b) => {
+          if ((a.stock === 0) !== (b.stock === 0))
+            return a.stock === 0 ? 1 : -1;
+          if (activeSort === "low")
+            return a.price - b.price || a.name.localeCompare(b.name);
+          if (activeSort === "high")
+            return b.price - a.price || a.name.localeCompare(b.name);
+          if (activeSort === "name") return a.name.localeCompare(b.name);
+          return (
+            PRODUCTS.findIndex((p) => p.id === a.id) -
+            PRODUCTS.findIndex((p) => p.id === b.id)
+          );
+        });
+        return copy;
+      }
+      function renderProducts(list) {
+        const grid = $("#product-grid");
+        $("#result-count").textContent =
+          `${list.length} ${list.length === 1 ? "tea" : "teas"}`;
+        if (!list.length) {
+          grid.innerHTML =
+            '<div class="empty-state"><h3>No teas found</h3><p>Try another search or clear the filters.</p><button class="button secondary" type="button" id="clear-filters">Clear filters</button></div>';
+          $("#clear-filters").addEventListener("click", clearFilters);
+          return;
+        }
+        grid.innerHTML = list
+          .map((p) => {
+            const wished = savedWishes.includes(p.id);
+            const rating = p.rating
+              ? `<span class="rating" aria-label="Rated ${p.rating} out of 5">★ ${p.rating} (${p.reviews})</span>`
+              : "";
+            return `<article class="product-card"><div class="product-image-wrap"><img class="product-image" src="${p.image}" alt="${escapeHTML(p.name)} tea packaging with tea leaves" loading="lazy" width="500" height="500"><button class="wish-button" type="button" data-wish="${p.id}" aria-pressed="${wished}" aria-label="${wished ? "Remove" : "Save"} ${escapeHTML(p.name)} ${wished ? "from" : "to"} wishlist"><svg width="21" height="21" viewBox="0 0 24 24" fill="${wished ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button></div><div class="product-info"><h3><button class="product-title-link" type="button" data-quick="${p.id}" style="border:0;padding:0;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer">${escapeHTML(p.name)}</button></h3><p class="product-desc">${escapeHTML(p.desc)}</p><div class="price-row"><span class="price">${formatPrice(p.price)}</span>${rating}</div><p class="stock ${p.stock === 0 ? "out" : ""}">${p.stock === 0 ? "Currently sold out" : `${p.stock} in stock`}</p><button class="button ${p.stock === 0 ? "secondary" : ""}" type="button" data-add="${p.id}" ${p.stock === 0 ? "disabled" : ""}>${p.stock === 0 ? "Sold out" : "Add to cart"}</button><button class="small-button secondary button" type="button" data-quick="${p.id}" style="margin-top:8px">View details</button></div></article>`;
+          })
+          .join("");
+      }
+      function applyView() {
+        const token = ++searchSequence;
+        const query = searchText.trim();
+        if (!query) {
+          const list = PRODUCTS.filter(
+            (p) =>
+              (activeCategory === "all" || p.category === activeCategory) &&
+              (!$("#wishlist-filter").dataset.active ||
+                savedWishes.includes(p.id)),
+          );
+          renderProducts(sortList(list));
+          return;
+        }
+        $("#product-grid").innerHTML =
+          '<div class="empty-state" role="status">Searching teas…</div>';
+        $("#result-count").textContent = "Searching…";
+        API.search(query)
+          .then((ids) => {
+            if (token !== searchSequence) return;
+            const list = PRODUCTS.filter(
+              (p) =>
+                ids.includes(p.id) &&
+                (activeCategory === "all" || p.category === activeCategory) &&
+                (!$("#wishlist-filter").dataset.active ||
+                  savedWishes.includes(p.id)),
+            );
+            renderProducts(sortList(list));
+          })
+          .catch(() => {
+            if (token === searchSequence) {
+              renderProducts([]);
+              showToast("Search is temporarily unavailable. Please try again.");
+            }
+          });
+      }
+      function clearFilters() {
+        activeCategory = "all";
+        activeSort = "featured";
+        searchText = "";
+        $("#shop-search").value = "";
+        $("#header-search").value = "";
+        $("#sort").value = "featured";
+        $("#wishlist-filter").dataset.active = "";
+        $$(".filter-chip").forEach((b) =>
+          b.setAttribute("aria-pressed", String(b.dataset.category === "all")),
+        );
+        applyView();
+      }
+      function escapeHTML(value) {
+        return String(value).replace(
+          /[&<>"']/g,
+          (ch) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[ch],
+        );
+      }
+      function addToCart(id) {
+        const p = getProduct(id);
+        if (!p || p.stock <= 0) {
+          showToast("This tea is currently sold out.");
+          return;
+        }
+        const line = cart.find((c) => c.id === p.id);
+        const qty = line ? line.qty : 0;
+        const cap = Math.min(MAX_PER_PRODUCT, p.stock);
+        if (qty >= cap) {
+          showToast(
+            `You can add up to ${cap} pack${cap === 1 ? "" : "s"} of ${p.name}.`,
+          );
+          return;
+        }
+        if (line) line.qty++;
+        else cart.push({ id: p.id, qty: 1 });
+        saveCart();
+        updateCount();
+        renderCart();
+        showToast(`${p.name} added to your cart.`);
+      }
+      function changeQty(id, delta) {
+        const p = getProduct(id),
+          line = cart.find((c) => c.id === Number(id));
+        if (!p || !line) return;
+        const next = line.qty + delta;
+        if (next < 1) {
+          removeItem(id);
+          return;
+        }
+        line.qty = Math.min(MAX_PER_PRODUCT, p.stock, next);
+        saveCart();
+        renderCart();
+        updateCount();
+      }
+      function removeItem(id) {
+        cart = cart.filter((c) => c.id !== Number(id));
+        if (!cart.length) {
+          appliedCoupon = "";
+          discount = 0;
+          $("#coupon-code").value = "";
+          $("#coupon-message").textContent = "";
+        }
+        saveCart();
+        renderCart();
+        updateCount();
+        showToast("Item removed from your cart.");
+      }
+      function renderCart() {
+        if (appliedCoupon === "WELCOME10" && subtotal() < 399) {
+          appliedCoupon = "";
+          discount = 0;
+          $("#coupon-message").className = "form-message error";
+          $("#coupon-message").textContent =
+            "Coupon removed because the cart subtotal is now below ₹399.";
+        }
+        const root = $("#cart-items");
+        if (!cart.length) {
+          root.innerHTML =
+            '<div class="cart-empty"><p>Your cart is waiting for a good cup of tea.</p><button class="button" type="button" id="empty-shop">Explore the teas</button></div>';
+          $("#empty-shop").addEventListener("click", closeCart);
+          $("#coupon-form").hidden = true;
+          $("#shipping-note").textContent =
+            "Add teas to your cart to see shipping.";
+          $("#shipping-progress").style.width = "0%";
+          $("#cart-totals").innerHTML = "";
+          $("#checkout-button").disabled = true;
+          return;
+        }
+        $("#coupon-form").hidden = false;
+        root.innerHTML = cart
+          .map((line) => {
+            const p = getProduct(line.id);
+            return `<div class="cart-line"><div><div class="cart-line-name">${escapeHTML(p.name)}</div><div class="cart-line-sub">${formatPrice(p.price)} per pack</div><div class="cart-line-actions"><button class="qty-button" type="button" data-minus="${p.id}" aria-label="Decrease ${escapeHTML(p.name)} quantity">−</button><span class="qty-number" aria-label="Quantity ${line.qty}">${line.qty}</span><button class="qty-button" type="button" data-plus="${p.id}" aria-label="Increase ${escapeHTML(p.name)} quantity" ${line.qty >= Math.min(MAX_PER_PRODUCT, p.stock) ? "disabled" : ""}>+</button><button class="remove-button" type="button" data-remove="${p.id}">Remove</button></div></div><strong>${formatPrice(p.price * line.qty)}</strong></div>`;
+          })
+          .join("");
+        discount = calculateDiscount();
+        const sub = subtotal(),
+          ship = shippingCost(),
+          grand = total(),
+          afterDiscount = sub - discount;
+        const remaining = Math.max(0, FREE_SHIPPING_THRESHOLD - afterDiscount);
+        $("#shipping-note").textContent = remaining
+          ? `Add ${formatPrice(remaining)} more after discounts for free shipping.`
+          : "Your order qualifies for free shipping.";
+        $("#shipping-progress").style.width =
+          `${Math.min(100, (afterDiscount / FREE_SHIPPING_THRESHOLD) * 100)}%`;
+        $("#cart-totals").innerHTML =
+          `<div class="total-line"><span>Subtotal</span><span>${formatPrice(sub)}</span></div><div class="total-line"><span>Discount${appliedCoupon ? " (WELCOME10)" : ""}</span><span>−${formatPrice(discount)}</span></div><div class="total-line"><span>Shipping</span><span>${ship === 0 ? "Free" : formatPrice(ship)}</span></div><div class="total-line grand"><span>Total</span><span>${formatPrice(grand)}</span></div>`;
+        $("#checkout-button").disabled = false;
+      }
+      function openCart() {
+        lastFocusedElement = document.activeElement;
+        renderCart();
+        $("#overlay").classList.add("open");
+        $("#cart-drawer").classList.add("open");
+        $("#cart-drawer").setAttribute("aria-hidden", "false");
+        $("#overlay").setAttribute("aria-hidden", "false");
+        $("#close-cart").focus();
+        document.body.style.overflow = "hidden";
+      }
+      function closeCart() {
+        $("#cart-drawer").classList.remove("open");
+        $("#overlay").classList.remove("open");
+        $("#cart-drawer").setAttribute("aria-hidden", "true");
+        $("#overlay").setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (lastFocusedElement && lastFocusedElement.focus)
+          lastFocusedElement.focus();
+      }
+      function applyCoupon(event) {
+        event?.preventDefault();
+        const code = $("#coupon-code").value.trim().toUpperCase();
+        if (appliedCoupon === "WELCOME10") {
+          $("#coupon-message").className = "form-message success";
+          $("#coupon-message").textContent =
+            "WELCOME10 is already applied to this order.";
+          return;
+        }
+        if (code !== "WELCOME10") {
+          $("#coupon-message").className = "form-message error";
+          $("#coupon-message").textContent =
+            "That code is not recognised. Check it and try again.";
+          return;
+        }
+        if (subtotal() < 399) {
+          $("#coupon-message").className = "form-message error";
+          $("#coupon-message").textContent =
+            "Add items worth at least ₹399 to use this code.";
+          return;
+        }
+        if (eligibleSubtotal() <= 0) {
+          $("#coupon-message").className = "form-message error";
+          $("#coupon-message").textContent =
+            "This order has no items eligible for this code.";
+          return;
+        }
+        appliedCoupon = "WELCOME10";
+        discount = calculateDiscount();
+        $("#coupon-message").className = "form-message success";
+        $("#coupon-message").textContent =
+          `WELCOME10 applied. You saved ${formatPrice(discount)}.`;
+        renderCart();
+      }
+      function openQuickView(id) {
+        const p = getProduct(id);
+        if (!p) return;
+        lastFocusedElement = document.activeElement;
+        $("#quick-view-content").innerHTML =
+          `<img src="${p.image}" alt="${escapeHTML(p.name)} tea packaging" width="500" height="500"><div><p class="eyebrow">${escapeHTML(p.category)} tea</p><h2 id="quick-view-title">${escapeHTML(p.name)}</h2><p>${escapeHTML(p.desc)}</p><p class="price">${formatPrice(p.price)}</p><p class="small">${p.stock > 0 ? `${p.stock} packs in stock` : "Currently sold out"}</p><button class="button" type="button" id="quick-add" ${p.stock === 0 ? "disabled" : ""}>${p.stock === 0 ? "Sold out" : "Add to cart"}</button></div>`;
+        $("#quick-add").addEventListener("click", () => addToCart(p.id));
+        $("#quick-view").classList.add("open");
+        $("#quick-view").setAttribute("aria-hidden", "false");
+        $("#overlay").classList.add("open");
+        $("#overlay").setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+        $("#close-quick-view").focus();
+      }
+      function closeQuickView() {
+        $("#quick-view").classList.remove("open");
+        $("#quick-view").setAttribute("aria-hidden", "true");
+        $("#overlay").classList.remove("open");
+        $("#overlay").setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+        if (lastFocusedElement && lastFocusedElement.focus)
+          lastFocusedElement.focus();
+      }
+      function toggleWish(id) {
+        const p = getProduct(id);
+        if (!p) return;
+        const exists = savedWishes.includes(p.id);
+        savedWishes = exists
+          ? savedWishes.filter((x) => x !== p.id)
+          : [...savedWishes, p.id];
+        saveWishes();
+        applyView();
+        showToast(
+          exists ? "Removed from your saved teas." : "Saved to your wishlist.",
+        );
+      }
+      function showToast(message) {
+        const toast = $("#toast");
+        toast.textContent = message;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+      }
+      function syncSearch(value, source) {
+        searchText = value;
+        $("#header-search").value = value;
+        $("#shop-search").value = value;
+        applyView();
+      }
+      $("#header-search").addEventListener("input", (e) =>
+        syncSearch(e.target.value, "header"),
+      );
+      $("#shop-search").addEventListener("input", (e) =>
+        syncSearch(e.target.value, "shop"),
+      );
+      $("#sort").addEventListener("change", (e) => {
+        activeSort = e.target.value;
+        applyView();
+      });
+      $$(".filter-chip").forEach((button) =>
+        button.addEventListener("click", () => {
+          activeCategory = button.dataset.category;
+          $$(".filter-chip").forEach((b) =>
+            b.setAttribute("aria-pressed", String(b === button)),
+          );
+          applyView();
+        }),
+      );
+      $("#product-grid").addEventListener("click", (e) => {
+        const add = e.target.closest("[data-add]");
+        const wish = e.target.closest("[data-wish]");
+        const quick = e.target.closest("[data-quick]");
+        if (add) addToCart(add.dataset.add);
+        else if (wish) toggleWish(wish.dataset.wish);
+        else if (quick) openQuickView(quick.dataset.quick);
+      });
+      $("#wishlist-filter").addEventListener("click", () => {
+        const on = $("#wishlist-filter").dataset.active === "true";
+        $("#wishlist-filter").dataset.active = on ? "" : "true";
+        $("#wishlist-filter").setAttribute("aria-pressed", String(!on));
+        applyView();
+        $("#shop").scrollIntoView({ behavior: "smooth" });
+        if (!on && !savedWishes.length)
+          showToast("Save a tea with the heart icon to build your wishlist.");
+      });
+      $("#open-cart").addEventListener("click", openCart);
+      $("#close-cart").addEventListener("click", closeCart);
+      $("#continue-shopping").addEventListener("click", closeCart);
+      $("#overlay").addEventListener("click", () => {
+        if ($("#cart-drawer").classList.contains("open")) closeCart();
+        if ($("#quick-view").classList.contains("open")) closeQuickView();
+      });
+      $("#close-quick-view").addEventListener("click", closeQuickView);
+      $("#cart-items").addEventListener("click", (e) => {
+        const plus = e.target.closest("[data-plus]"),
+          minus = e.target.closest("[data-minus]"),
+          remove = e.target.closest("[data-remove]");
+        if (plus) changeQty(plus.dataset.plus, 1);
+        if (minus) changeQty(minus.dataset.minus, -1);
+        if (remove) removeItem(remove.dataset.remove);
+      });
+      $("#coupon-form").addEventListener("submit", applyCoupon);
+      $("#checkout-button").addEventListener("click", () => {
+        if (!cart.length) {
+          showToast("Your cart is empty.");
+          return;
+        }
+        const form = $("#checkout-form");
+        form.elements.items.value = JSON.stringify(
+          cart.map((line) => ({ id: line.id, qty: line.qty })),
+        );
+        form.elements.coupon.value = appliedCoupon;
+        form.submit();
+      });
+      $("#delivery-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const pin = $("#pincode").value.trim(),
+          msg = $("#pin-message"),
+          button = $("#pin-submit");
+        msg.className = "form-message";
+        msg.textContent = "Checking delivery…";
+        button.disabled = true;
+        try {
+          const result = await API.checkPincode(pin);
+          if (result.serviceable) {
+            msg.className = "form-message success";
+            msg.textContent = `Estimated delivery: ${result.days} working day${result.days === 1 ? "" : "s"} to ${pin}.`;
+          } else {
+            msg.className = "form-message error";
+            msg.textContent = `Sorry, delivery is not currently available to ${pin}.`;
+          }
+        } catch (error) {
+          msg.className = "form-message error";
+          msg.textContent =
+            error.message === "INVALID_PINCODE"
+              ? "Enter a valid 6-digit Indian pincode starting from 1–9."
+              : "We could not check delivery right now. Please try again.";
+        } finally {
+          button.disabled = false;
+        }
+      });
+      $("#newsletter-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const input = $("#newsletter-email"),
+          msg = $("#newsletter-message");
+        if (!input.checkValidity()) {
+          msg.className = "form-message error";
+          msg.textContent = "Please enter a valid email address.";
+          input.focus();
+          return;
+        }
+        msg.className = "form-message success";
+        msg.textContent =
+          "Thank you for your interest. Newsletter signup is a demo and no email has been sent.";
+        input.value = "";
+      });
+      $("#menu-toggle").addEventListener("click", () => {
+        const nav = $("#main-nav"),
+          open = nav.classList.toggle("open");
+        $("#menu-toggle").setAttribute("aria-expanded", String(open));
+        $("#menu-toggle").setAttribute(
+          "aria-label",
+          open ? "Close navigation" : "Open navigation",
+        );
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          if ($("#cart-drawer").classList.contains("open")) closeCart();
+          if ($("#quick-view").classList.contains("open")) closeQuickView();
+        }
+        if (e.key === "Tab" && $("#cart-drawer").classList.contains("open")) {
+          const items = $$(
+            "#cart-drawer button:not(:disabled),#cart-drawer input:not(:disabled)",
+          );
+          const first = items[0],
+            last = items[items.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      });
+      renderProducts(sortList(PRODUCTS));
+      updateCount();
+      renderCart();
+    </script>
+    <script type="application/ld+json" id="organization-schema">
+      {
+        "@context": "https://schema.org",
+        "@type": "OnlineStore",
+        "name": "Mistvale Tea Co.",
+        "url": "https://mistvale.example/",
+        "logo": "https://mistvale.example/images/logo.svg",
+        "email": "hello@mistvale.example",
+        "telephone": "+91 90000 12345",
+        "foundingDate": "2019",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "14 Hill Cart Road",
+          "addressLocality": "Siliguri",
+          "addressRegion": "West Bengal",
+          "postalCode": "734001",
+          "addressCountry": "IN"
+        },
+        "sameAs": ["https://instagram.com/mistvale.example"]
+      }
+    </script>
+    <script type="application/ld+json" id="products-schema">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Product",
+            "name": "Assam Breakfast Black Tea",
+            "description": "Strong, malty CTC tea from Upper Assam estates. Perfect with milk and a little sugar in the morning.",
+            "image": "https://mistvale.example/images/tea-02.webp",
+            "sku": "101",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "349",
+              "availability": "https://schema.org/InStock",
+              "url": "https://mistvale.example/#shop"
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Darjeeling First Flush",
+            "description": "Delicate, floral spring harvest leaves with a muscatel note. Best without milk.",
+            "image": "https://mistvale.example/images/tea-01.webp",
+            "sku": "102",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "1299",
+              "availability": "https://schema.org/InStock",
+              "url": "https://mistvale.example/#shop"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.8,
+              "reviewCount": 128
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Kashmiri Kahwa",
+            "description": "Green tea with saffron, cardamom, cinnamon and almond flakes.",
+            "image": "https://mistvale.example/images/tea-05.webp",
+            "sku": "103",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "549",
+              "availability": "https://schema.org/InStock",
+              "url": "https://mistvale.example/#shop"
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Masala Chai Blend",
+            "description": "Bold Assam leaves with ginger, cardamom, clove and black pepper. Our bestseller.",
+            "image": "https://mistvale.example/images/tea-06.webp",
+            "sku": "104",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "399",
+              "availability": "https://schema.org/InStock",
+              "url": "https://mistvale.example/#shop"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.7,
+              "reviewCount": 342
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Nilgiri Green Tea",
+            "description": "Smooth, grassy green tea from the Blue Mountains of the south.",
+            "image": "https://mistvale.example/images/tea-03.webp",
+            "sku": "105",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "449",
+              "availability": "https://schema.org/InStock",
+              "url": "https://mistvale.example/#shop"
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Chamomile & Tulsi",
+            "description": "Caffeine-free calming blend of chamomile flowers and holy basil.",
+            "image": "https://mistvale.example/images/tea-04.webp",
+            "sku": "106",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "499",
+              "availability": "https://schema.org/InStock",
+              "url": "https://mistvale.example/#shop"
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Hibiscus Rose Infusion",
+            "description": "Tangy hibiscus with rose petals. Lovely iced.",
+            "image": "https://mistvale.example/images/tea-07.webp",
+            "sku": "107",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "599",
+              "availability": "https://schema.org/OutOfStock",
+              "url": "https://mistvale.example/#shop"
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Tea Lover's Sampler Gift Box",
+            "description": "Six of our favourite teas in a wooden gift box with a brewing guide.",
+            "image": "https://mistvale.example/images/tea-08.webp",
+            "sku": "108",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "INR",
+              "price": "1899",
+              "availability": "https://schema.org/InStock",
+              "url": "https://mistvale.example/#shop"
+            }
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json" id="faq-schema">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does delivery take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2 to 5 working days depending on your pincode. Use the delivery check to see yours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I return tea?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unopened packs can be returned within 7 days of delivery. Opened tea cannot be returned for hygiene reasons."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How should I store my tea?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In an airtight container, away from light, heat and strong smells. It tastes best within 6 months of opening."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Chamomile & Tulsi caffeine-free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, it is a caffeine-free herbal blend."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you ship outside India?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not yet. We currently deliver within India only."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I send tea as a gift?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The Tea Lover's Sampler comes in a wooden gift box with a brewing guide."
+            }
+          }
+        ]
+      }
+    </script>
+  </body>
+</html>
